@@ -1,6 +1,4 @@
-Welcome to the Ultralytics YOLOv8 🚀 wiki! Here you'll find comprehensive documentation, tutorials, and examples to help you get started with YOLOv8, train models on custom datasets, and deploy your models in various applications. Join the thriving community and contribute to the ongoing development and improvement of this powerful deep learning tool.
-
-For full documentation please visit the [YOLOv8 Docs](https://docs.ultralytics.com).
+Welcome to the Ultralytics YOLOv8 🚀 wiki! Here you'll find useful tutorials, environments, and the current repo status. Please visit https://docs.ultralytics.com/ also for full YOLOv8 documentation.
 
 ## Tutorials
 
