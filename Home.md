@@ -9,7 +9,7 @@ Welcome to the Ultralytics YOLOv8 🚀 wiki! Here you'll find useful tutorials, 
   - [Predict](https://docs.ultralytics.com/modes/predict/): Perform object detection with your YOLOv8 model.
   - [Export](https://docs.ultralytics.com/modes/export/): Export YOLOv8 models to various formats.
   - [Track](https://docs.ultralytics.com/modes/track/): Apply YOLOv8 for object tracking in videos.
-  - [Benchmark](https://docs.ultralytics.com/benchmark/): Evaluate YOLOv8 performance and compare export formats.
+  - [Benchmark](https://docs.ultralytics.com/modes/benchmark/): Evaluate YOLOv8 performance and compare export formats.
 - [Tasks](https://docs.ultralytics.com/tasks/): Discover YOLOv8 capabilities for various tasks.
   - [Detect](https://docs.ultralytics.com/tasks/detect/): Object detection with YOLOv8.
   - [Segment](https://docs.ultralytics.com/tasks/segment/): Instance segmentation using YOLOv8.
