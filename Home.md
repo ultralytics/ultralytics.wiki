@@ -1,32 +1,39 @@
-Welcome to the Ultralytics YOLOv8 🚀 wiki! Here you'll find useful tutorials, environments, and the current repo status. Please visit [https://docs.ultralytics.com](https://docs.ultralytics.com) also for full YOLOv8 documentation.
+Here’s an improved version of your copy, making it timeless, more engaging, and SEO-optimized:
+
+---
+
+Welcome to the Ultralytics YOLO wiki! 🎯 Here, you'll find all the resources you need to get the most out of the YOLO object detection framework. From in-depth tutorials to seamless deployment guides, explore the powerful capabilities of YOLO for your computer vision needs. For full documentation, head to [Ultralytics Docs](https://docs.ultralytics.com).
 
 ## Tutorials
 
-Unlock the full potential of YOLOv8 with our comprehensive tutorials! Whether you're looking to train your model, validate its performance, or deploy it in the real-world, we've got you covered. Follow these guides to take your YOLOv8 skills to the next level.
+Unlock YOLO's full potential with our step-by-step tutorials! Whether you're training a model, validating performance, or deploying it in real-world applications, we’ve got you covered. These guides will elevate your computer vision skills and help you leverage YOLO for superior results.
 
-- [Quickstart](https://docs.ultralytics.com/quickstart/): Get started with YOLOv8 in just a few steps.
-- [Modes](https://docs.ultralytics.com/modes/): Overview of different YOLOv8 operation modes.
-  - [Train](https://docs.ultralytics.com/modes/train/): Learn how to train YOLOv8 on your dataset.
-  - [Val](https://docs.ultralytics.com/modes/val/): Validate your trained YOLOv8 model.
-  - [Predict](https://docs.ultralytics.com/modes/predict/): Perform object detection with your YOLOv8 model.
-  - [Export](https://docs.ultralytics.com/modes/export/): Export YOLOv8 models to various formats.
-  - [Track](https://docs.ultralytics.com/modes/track/): Apply YOLOv8 for object tracking in videos.
-  - [Benchmark](https://docs.ultralytics.com/modes/benchmark/): Evaluate YOLOv8 performance and compare export formats.
-- [Tasks](https://docs.ultralytics.com/tasks/): Discover YOLOv8 capabilities for various tasks.
-  - [Detect](https://docs.ultralytics.com/tasks/detect/): Object detection with YOLOv8.
-  - [Segment](https://docs.ultralytics.com/tasks/segment/): Instance segmentation using YOLOv8.
-  - [Classify](https://docs.ultralytics.com/tasks/classify/): Image classification with YOLOv8.
-  - [Pose](https://docs.ultralytics.com/tasks/pose/): Human pose estimation using YOLOv8.
-
+- [Quickstart Guide](https://docs.ultralytics.com/quickstart/): Get YOLO up and running in just a few easy steps.
+- [Operation Modes](https://docs.ultralytics.com/modes/): Learn how to operate YOLO in various modes for different use cases.
+  - [Train](https://docs.ultralytics.com/modes/train/): Train YOLO on custom datasets with precision.
+  - [Validate](https://docs.ultralytics.com/modes/val/): Validate your trained model's accuracy and performance.
+  - [Predict](https://docs.ultralytics.com/modes/predict/): Detect objects and make predictions using YOLO.
+  - [Export](https://docs.ultralytics.com/modes/export/): Export models to different formats for diverse environments.
+  - [Track](https://docs.ultralytics.com/modes/track/): Track objects across video sequences.
+  - [Benchmark](https://docs.ultralytics.com/modes/benchmark/): Benchmark your YOLO model's performance across multiple formats.
+  
+- [Tasks](https://docs.ultralytics.com/tasks/): Explore the range of tasks YOLO can tackle effortlessly.
+  - [Object Detection](https://docs.ultralytics.com/tasks/detect/): Detect objects in images and videos with precision.
+  - [Instance Segmentation](https://docs.ultralytics.com/tasks/segment/): Segment objects within images using advanced techniques.
+  - [Image Classification](https://docs.ultralytics.com/tasks/classify/): Classify images with YOLO’s high-speed inference.
+  - [Pose Estimation](https://docs.ultralytics.com/tasks/pose/): Estimate human poses and track movements accurately.
+  - [Oriented Bounding Boxes](https://docs.ultralytics.com/tasks/obb/): Use Oriented Bounding Boxes for enhanced object localization.
 
 ## Environments
 
-YOLOv8 may be run in any of the following up-to-date verified environments (with all dependencies including [CUDA](https://developer.nvidia.com/cuda)/[CUDNN](https://developer.nvidia.com/cudnn), [Python](https://www.python.org/) and [PyTorch](https://pytorch.org/) preinstalled):
+Run YOLO seamlessly in any verified environment, fully equipped with dependencies like [CUDA](https://developer.nvidia.com/cuda), [CUDNN](https://developer.nvidia.com/cudnn), [Python](https://www.python.org/), and [PyTorch](https://pytorch.org/). YOLO's flexibility ensures compatibility with the latest technology stacks.
 
-- **Notebooks** with free GPU: <a href="https://bit.ly/yolov5-paperspace-notebook"><img src="https://assets.paperspace.io/img/gradient-badge.svg" alt="Run on Gradient"></a> <a href="https://colab.research.google.com/github/ultralytics/yolov5/blob/master/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open In Colab"></a> <a href="https://www.kaggle.com/ultralytics/yolov5"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open In Kaggle"></a>
+- **Notebooks** with free GPU: <a href="https://console.paperspace.com/github/ultralytics/ultralytics"><img src="https://assets.paperspace.io/img/gradient-badge.svg" alt="Run Ultralytics on Gradient"></a>
+    <a href="https://colab.research.google.com/github/ultralytics/ultralytics/blob/main/examples/tutorial.ipynb"><img src="https://colab.research.google.com/assets/colab-badge.svg" alt="Open Ultralytics In Colab"></a>
+    <a href="https://www.kaggle.com/models/ultralytics/yolo11"><img src="https://kaggle.com/static/images/open-in-kaggle.svg" alt="Open Ultralytics In Kaggle"></a>
 - **Google Cloud** Deep Learning VM. See [GCP Quickstart Guide](https://docs.ultralytics.com/yolov5/environments/google_cloud_quickstart_tutorial/)
-- **Amazon** Deep Learning AMI. See [AWS Quickstart Guide](https://docs.ultralytics.com/yolov5/environments/aws_quickstart_tutorial/)
-- **Docker Image**. See [Docker Quickstart Guide](https://docs.ultralytics.com/yolov5/environments/docker_image_quickstart_tutorial/) <a href="https://hub.docker.com/r/ultralytics/yolov5"><img src="https://img.shields.io/docker/pulls/ultralytics/yolov5?logo=docker" alt="Docker Pulls"></a>
+- **Amazon** Sagemaker. See [Amazon Sagemaker Quickstart Guide](https://docs.ultralytics.com/integrations/amazon-sagemaker/)
+- **Docker Image**. See [Docker Quickstart Guide](https://docs.ultralytics.com/guides/docker-quickstart/) <a href="https://hub.docker.com/r/ultralytics/ultralytics"><img src="https://img.shields.io/docker/pulls/ultralytics/ultralytics?logo=docker" alt="Ultralytics Docker Pulls"></a>
 
 ## Status
 
@@ -48,5 +55,5 @@ If this badge is green, all [Ultralytics CI](https://github.com/ultralytics/ultr
   <img src="https://github.com/ultralytics/assets/raw/main/social/logo-transparent.png" width="3%" alt="space">
   <a href="https://ultralytics.com/bilibili"><img src="https://github.com/ultralytics/assets/raw/main/social/logo-social-bilibili.png" width="3%" alt="Ultralytics BiliBili"></a>
   <img src="https://github.com/ultralytics/assets/raw/main/social/logo-transparent.png" width="3%" alt="space">
-  <a href="https://ultralytics.com/discord"><img src="https://github.com/ultralytics/assets/raw/main/social/logo-social-discord.png" width="3%" alt="Ultralytics Discord"></a>
+  <a href="https://discord.com/invite/ultralytics"><img src="https://github.com/ultralytics/assets/raw/main/social/logo-social-discord.png" width="3%" alt="Ultralytics Discord"></a>
 </div>
