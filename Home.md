@@ -1,8 +1,4 @@
-Here’s an improved version of your copy, making it timeless, more engaging, and SEO-optimized:
-
----
-
-Welcome to the Ultralytics YOLO wiki! 🎯 Here, you'll find all the resources you need to get the most out of the YOLO object detection framework. From in-depth tutorials to seamless deployment guides, explore the powerful capabilities of YOLO for your computer vision needs. For full documentation, head to [Ultralytics Docs](https://docs.ultralytics.com).
+Welcome to the [Ultralytics](https://www.ultralytics.com) YOLO wiki! 🎯 Here, you'll find all the resources you need to get the most out of the YOLO object detection framework. From in-depth tutorials to seamless deployment guides, explore the powerful capabilities of YOLO for your computer vision needs. For full documentation, head to [Ultralytics Docs](https://docs.ultralytics.com).
 
 ## Tutorials
 
