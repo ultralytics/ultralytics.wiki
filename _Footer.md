@@ -1,6 +1,6 @@
-© 2025 Ultralytics Inc. All rights reserved.  
+© 2026 Ultralytics Inc. All rights reserved.  
 https://ultralytics.com
 
 [Docs](https://docs.ultralytics.com/)  
-[HUB](https://hub.ultralytics.com/)  
-[Community](https://ultralytics.com/discord/)
+[Platform](https://platform.ultralytics.com/)  
+[Community](https://www.ultralytics.com/support)
